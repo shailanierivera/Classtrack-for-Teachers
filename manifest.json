@@ -1,0 +1,10 @@
+{
+  "name": "ClassTrack Teacher",
+  "short_name": "CT Teacher",
+  "description": "Manage attendance and recitation sessions",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0d1117",
+  "theme_color": "#6366f1",
+  "orientation": "portrait"
+}
